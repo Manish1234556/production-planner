@@ -22,5 +22,4 @@ Calendar days only, no capacity limits, one open order per part, and a new order
 ## Next steps
 Skip weekends, add a second vendor per part, add work-centre capacity.
 
-## Credits
-Starter version written with AI assistance (Claude).
+
