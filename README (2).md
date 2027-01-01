@@ -22,5 +22,3 @@ Five-day week with no holidays, lead times in calendar days, no capacity limits,
 ## Next steps
 Add holidays, a second vendor per part, add work-centre capacity.
 
-## Credits
-Code, including weekend scheduling, written with AI assistance (Claude).
