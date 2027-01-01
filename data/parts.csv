@@ -1,0 +1,6 @@
+part,in_stock,on_order,arrival,lead_days
+New motor,0,2,2027-02-05,56
+Gearbox,3,2,2027-01-29,30
+Frame,5,0,,21
+PLC,2,3,2027-01-21,25
+Sensor kit,10,0,,14

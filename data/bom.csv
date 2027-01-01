@@ -1,0 +1,16 @@
+machine,part,qty
+M1,New motor,1
+M1,Frame,1
+M1,PLC,1
+M2,New motor,1
+M2,Gearbox,1
+M2,Sensor kit,1
+M3,New motor,1
+M3,Frame,1
+M3,PLC,1
+M4,Gearbox,1
+M4,Frame,1
+M4,Sensor kit,1
+M5,New motor,1
+M5,Gearbox,1
+M5,PLC,1
